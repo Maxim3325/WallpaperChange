@@ -37,7 +37,7 @@ namespace WpfApp1
             string imagePath = System.IO.Path.Combine(exePath, "i.webp");
             string path = @"\\dotawallpapers.com-marci-anime-girl-in-a-lotus-flower-2432x1664";
             Class1.Set(imagePath);
-            DesktopIcons.Show();
+            DesktopIcons.Show(); 
         }
     }
 }
